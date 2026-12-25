@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioNano UFPE, biossensores e nanomateriais</title>
+<meta name="description" content="Laboratório de Biodispositivos Nanoestruturados da UFPE: biossensores eletroquímicos para câncer, vírus, bactérias e parasitas.">
+<meta property="og:title" content="BioNano UFPE, biossensores e nanomateriais">
+<meta property="og:description" content="Laboratório de Biodispositivos Nanoestruturados da UFPE: biossensores eletroquímicos para câncer, vírus, bactérias e parasitas.">
+<meta property="og:image" content="https://lucasaraujobr.github.io/bionano/assets/img/logo.webp">
+<meta name="theme-color" content="#25013C">
+<script>
+(function () {
+  var l; try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('idioma'); if (/^(pt|en|fr)$/.test(l)) localStorage.setItem('idioma', l); } catch (e) {}
+  document.documentElement.dataset.idioma = l = /^(en|fr)$/.test(l) ? l : 'pt';
+  document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
+})();
+</script>
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/stix-two-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="inicio">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo no-banner">
+  <a class="marca" href="index.html"><img src="assets/img/logo.webp" alt="" width="48" height="48">BioNano</a>
+  <nav class="nav" id="menu" aria-label="Principal">
+    <a class="nav-item" href="index.html#bionano">O BioNano</a>
+    <div class="nav-grupo"><button type="button" aria-expanded="false">Publicações <svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1.5 5 5 5-5"/></svg></button><div class="sub"><a href="publicacoes.html?tipo=artigo"><strong>Artigos</strong><span>Periódicos internacionais, com DOI</span></a><a href="publicacoes.html?tipo=tese"><strong>Teses</strong><span>Orientadas no laboratório</span></a><a href="publicacoes.html?tipo=dissertacao"><strong>Dissertações</strong><span>Orientadas no laboratório</span></a><a href="publicacoes.html?tipo=tcc"><strong>TCCs</strong><span>Trabalhos de conclusão de curso</span></a><a href="publicacoes.html?tipo=patente"><strong>Patentes</strong><span>Dispositivos e processos do grupo</span></a><a href="publicacoes.html"><strong>Todos os trabalhos</strong><span>Busca por alvo, autor ou material</span></a></div></div>
+    <div class="nav-grupo"><button type="button" aria-expanded="false">Equipe <svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1.5 5 5 5-5"/></svg></button><div class="sub"><a href="equipe.html#coordenacao"><strong>Coordenação</strong><span>Docentes responsáveis</span></a><a href="equipe.html#doutorado"><strong>Doutorado</strong><span>Teses e currículos</span></a><a href="equipe.html#mestrado"><strong>Mestrado</strong><span>Dissertações e currículos</span></a><a href="equipe.html#graduacao"><strong>Graduação</strong><span>Trabalhos de conclusão de curso</span></a><a href="equipe.html#colaboracao"><strong>Colaboração</strong><span>Coorientação e coautoria</span></a><a href="equipe.html"><strong>Toda a equipe</strong><span>Trabalhos e currículos</span></a></div></div>
+    <a class="nav-item" href="index.html#noticias">Notícias</a>
+    <a class="nav-item" href="index.html#apoio">Apoio</a>
+    <a class="nav-item" href="index.html#perguntas" aria-label="Perguntas frequentes">FAQ</a>
+    <a class="nav-contato" href="#contato">Contato</a>
+  </nav>
+  <div class="nav-grupo idioma"><button type="button" aria-expanded="false" aria-label="Escolher idioma"><svg class="band" viewBox="0 0 30 20" aria-hidden="true"><path fill="#009739" d="M0 0h30v20H0z"/><path fill="#FEDD00" d="M15 2.4 27.200 10 15 17.600 2.800 10z"/><circle cx="15" cy="10" r="4.300" fill="#012169"/><path fill="none" stroke="#fff" stroke-width=".9" d="M10.900 9.100c3-.6 6 .3 8 2.700"/></svg><svg class="band" viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#C8102E" stroke-width="1.500" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="6.600" d="M15 0v20M0 10h30"/><path stroke="#C8102E" stroke-width="4" d="M15 0v20M0 10h30"/></svg><svg class="band" viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#002654" d="M0 0h10v20H0z"/><path fill="#CE1126" d="M20 0h10v20H20z"/></svg><svg class="seta" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1.5 5 5 5-5"/></svg></button>
+    <div class="sub"><a href="?lang=pt" lang="pt-BR" hreflang="pt-BR" data-lang="pt"><svg class="band" viewBox="0 0 30 20" aria-hidden="true"><path fill="#009739" d="M0 0h30v20H0z"/><path fill="#FEDD00" d="M15 2.4 27.200 10 15 17.600 2.800 10z"/><circle cx="15" cy="10" r="4.300" fill="#012169"/><path fill="none" stroke="#fff" stroke-width=".9" d="M10.900 9.100c3-.6 6 .3 8 2.700"/></svg>Português</a><a href="?lang=en" lang="en" hreflang="en" data-lang="en"><svg class="band" viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#C8102E" stroke-width="1.500" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="6.600" d="M15 0v20M0 10h30"/><path stroke="#C8102E" stroke-width="4" d="M15 0v20M0 10h30"/></svg>English</a><a href="?lang=fr" lang="fr" hreflang="fr" data-lang="fr"><svg class="band" viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#002654" d="M0 0h10v20H0z"/><path fill="#CE1126" d="M20 0h10v20H20z"/></svg>Français</a></div></div>
+  <button class="topo-abrir" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span></button>
+</header>
+<main id="conteudo">
+<section class="abertura" aria-labelledby="titulo">
+  <div class="palco">
+    <canvas data-molecula role="img" aria-label="Logo do BioNano: três moléculas de três átomos e três anéis que se ligam e se soltam"></canvas>
+    <noscript><img src="assets/img/logo.webp" alt="Logo do BioNano" style="object-fit:contain"></noscript>
+  </div>
+  <h1 id="titulo">Laboratório de Biodispositivos Nanoestruturados, UFPE</h1>
+</section>
+
+<section class="faixa apresenta" id="bionano" aria-labelledby="t-bionano">
+  <div class="sobre-lab">
+    <h2 id="t-bionano">O BioNano</h2>
+    <div>
+      <p class="lide">O BioNano é um grupo de pesquisa do Departamento de Bioquímica da Universidade Federal de Pernambuco, no Recife, dedicado a biossensores e nanomateriais.</p>
+      <div><p>O laboratório desenvolve sensores eletroquímicos que combinam filmes condutores, nanomateriais e elementos biológicos, como lectinas, sondas de DNA e peptídeos. Juntos, eles reconhecem oncogenes, vírus, bactérias e parasitas e convertem esse reconhecimento em sinal elétrico.</p><p>A coordenação é da Profa. Dra. Maria Danielly Lima de Oliveira e do Prof. Dr. César Augusto Souza de Andrade. O grupo forma estudantes de graduação, mestrado e doutorado, mantém o projeto de extensão BioNano Conecta e tem a Ox-Nano como startup associada.</p></div>
+    </div>
+  </div>
+  <ul class="paginas">
+    <li><a href="#pesquisa"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 31h34M5 37h34M9 31v-5M22 31v-5M35 31v-5"/><path d="M4 20a5 5 0 0 0 10 0M17 20a5 5 0 0 0 10 0M30 20a5 5 0 0 0 10 0"/><circle cx="22" cy="16" r="3.5"/><circle cx="35" cy="8" r="3.5"/></svg><strong>Pesquisa</strong><p>Plataformas de detecção para câncer, vírus, bactérias e parasitas.</p><span>Linhas de pesquisa <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a></li>
+    <li><a href="publicacoes.html"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M10 5h16l9 9v25H10z"/><path d="M26 5v9h9M16 21h13M16 27h13M16 33h8"/></svg><strong>Publicações</strong><p><b data-conta="artigo">10</b> artigos recentes, <b data-conta="tese dissertacao tcc">34</b> teses, dissertações e TCCs e <b data-conta="patente">12</b> patentes.</p><span>Acervo completo <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a></li>
+    <li><a href="equipe.html"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="15" r="7"/><circle cx="9" cy="33" r="5"/><circle cx="35" cy="33" r="5"/><path d="m17.500 20.500-5.500 8.500M26.500 20.500 32 29"/></svg><strong>Equipe</strong><p><b data-conta="pessoas">37</b> pesquisadores e estudantes, com trabalhos e currículos.</p><span>Diretório da equipe <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a></li>
+    <li><a href="#apoio"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="14" cy="22" r="9"/><circle cx="30" cy="22" r="9"/><path d="M19 22h6"/></svg><strong>Apoio</strong><p>Agências de fomento, startup associada e projeto de extensão.</p><span>Ver apoiadores <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a></li>
+  </ul>
+</section>
+
+<div class="divisa d-filme fundo" aria-hidden="true"></div>
+<section class="faixa fundo" aria-labelledby="t-recentes">
+  <div class="cabeca"><h2 id="t-recentes">Publicações recentes</h2><a class="link-forte" href="publicacoes.html">Ver todas</a></div>
+  <article class="destaque-artigo" id="destaque-artigo"></article>
+  <ul id="recentes"></ul>
+</section>
+
+<div class="divisa d-dna" aria-hidden="true"></div>
+<section class="faixa pesquisa" id="pesquisa" aria-labelledby="t-pesquisa">
+  <header><h2 id="t-pesquisa">Linhas de pesquisa</h2><p>Estrutura dos biossensores publicados pelo grupo, por alvo de detecção. Representação esquemática, sem escala.</p></header>
+  <div class="explora" id="explorador">
+    <div class="abas" role="tablist" aria-label="Alvos"></div>
+    <div role="tabpanel" id="sensor" tabindex="0">
+      <div class="sensor-quadro"><svg viewBox="0 0 640 560" aria-hidden="true"></svg><dl class="camadas"></dl></div>
+      <div class="sensor-artigo"></div>
+    </div>
+  </div>
+</section>
+
+<div class="divisa d-grafeno fundo" aria-hidden="true"></div>
+<section class="faixa fundo" id="carrossel" aria-labelledby="noticias">
+  <div class="cabeca"><h2 id="noticias">Notícias</h2>
+    <div class="car-botoes"><button type="button" aria-label="Notícias anteriores"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" aria-label="Próximas notícias"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 3 7 7-7 7"/></svg></button></div></div>
+  <ul class="trilho" tabindex="0" aria-label="Notícias"></ul>
+</section>
+
+<div class="divisa d-peptideo" aria-hidden="true"></div>
+<section class="faixa" aria-labelledby="t-equipe">
+  <div class="cabeca"><div><h2 id="t-equipe">Equipe</h2><p class="sobre">Cada átomo representa um trabalho publicado, orientado ou depositado.</p></div><a class="link-forte" href="equipe.html">Ver diretório completo</a></div>
+  <ul class="destaque" id="destaque-equipe"></ul>
+</section>
+
+<div class="divisa d-nanotubo fundo" aria-hidden="true"></div>
+<section class="faixa fundo apoio" id="apoio" aria-labelledby="t-apoio">
+  <div>
+    <div class="cabeca"><div><h2 id="t-apoio">Apoio e fomento</h2><p class="sobre">Agências financiadoras declaradas nos dez artigos mais recentes do grupo.</p></div><a class="link-forte" href="#contato">Contato para parcerias</a></div>
+    <ul class="apoio-lista">
+      <li><a href="https://www.gov.br/cnpq/pt-br" target="_blank" rel="noopener"><span class="apoio-logo"><img class="l-cnpq" src="assets/img/apoio/cnpq.png" alt="CNPq" width="440" height="135" loading="lazy"></span><span>Citado nos 10 artigos</span></a></li>
+      <li><a href="https://www.gov.br/capes/pt-br" target="_blank" rel="noopener"><span class="apoio-logo"><img class="l-capes" src="assets/img/apoio/capes.png" alt="CAPES" width="176" height="163" loading="lazy"></span><span>Citada em 8 artigos</span></a></li>
+      <li><a href="https://www.facepe.br/" target="_blank" rel="noopener"><span class="apoio-logo"><img class="l-facepe" src="assets/img/apoio/facepe.png" alt="FACEPE" width="440" height="157" loading="lazy"></span><span>Citada em 8 artigos</span></a></li>
+      <li><a href="https://www.finep.gov.br/" target="_blank" rel="noopener"><span class="apoio-logo"><img class="l-finep" src="assets/img/apoio/finep.svg" alt="Finep" width="129" height="60" loading="lazy"></span><span>Citada em 1 artigo</span></a></li>
+      <li><a href="https://www.ufpe.br/" target="_blank" rel="noopener"><span class="apoio-logo"><img class="l-ufpe" src="assets/img/apoio/ufpe.png" alt="Universidade Federal de Pernambuco" width="175" height="260" loading="lazy"></span><span>UFPE, sede do laboratório</span></a></li>
+    </ul>
+  </div>
+</section>
+<div class="rede fundo">
+  <a href="https://www.instagram.com/oxnano/" target="_blank" rel="noopener"><strong>Ox-Nano</strong><span>Startup associada ao laboratório. O projeto SensorPro, em oncologia prostática, foi aprovado no resultado preliminar da chamada Universal do CNPq.</span><span>Ver @oxnano</span></a>
+  <a href="https://www.instagram.com/bionanoconecta/" target="_blank" rel="noopener"><strong>BioNano Conecta</strong><span>Projeto de extensão do laboratório. Em outubro de 2026 realizou o encontro Conecta Elas, sobre mulheres na ciência.</span><span>Ver @bionanoconecta</span></a>
+</div>
+<div class="divisa d-lectina" aria-hidden="true"></div>
+<section class="faixa faq" id="perguntas" aria-labelledby="t-perguntas">
+  <div><h2 id="t-perguntas">Perguntas frequentes</h2><p class="sobre">Não encontrou o que procura?</p><a class="link-forte" href="#contato">Fale com o laboratório</a></div>
+  <div id="faq"></div>
+</section>
+</main>
+<footer class="rodape" id="contato">
+  <div class="rodape-grade">
+    <div>
+      <a class="marca" href="index.html"><img src="assets/img/logo.webp" alt="" width="48" height="48" loading="lazy">BioNano</a>
+      <address>Laboratório de Biodispositivos Nanoestruturados<br>Departamento de Bioquímica, UFPE<br>50670-901 Recife, PE<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Departamento+de+Bioqu%C3%ADmica+UFPE+Recife" target="_blank" rel="noopener">Ver no mapa</a></address>
+    </div>
+    <nav aria-labelledby="r-paginas"><h2 id="r-paginas">Páginas</h2><ul>
+      <li><a href="index.html">Início</a></li><li><a href="index.html#bionano">O BioNano</a></li><li><a href="index.html#pesquisa">Pesquisa</a></li><li><a href="publicacoes.html">Publicações</a></li><li><a href="equipe.html">Equipe</a></li><li><a href="index.html#noticias">Notícias</a></li><li><a href="index.html#apoio">Apoio</a></li><li><a href="index.html#perguntas">Perguntas frequentes</a></li></ul></nav>
+    <nav aria-labelledby="r-trabalhos"><h2 id="r-trabalhos">Trabalhos</h2><ul>
+      <li><a href="publicacoes.html?tipo=artigo">Artigos</a></li><li><a href="publicacoes.html?tipo=tese">Teses</a></li><li><a href="publicacoes.html?tipo=dissertacao">Dissertações</a></li><li><a href="publicacoes.html?tipo=tcc">TCCs</a></li><li><a href="publicacoes.html?tipo=patente">Patentes</a></li></ul></nav>
+    <div class="rodape-contato"><h2>Contatos</h2>
+      <a href="mailto:maria.dloliveira@ufpe.br">maria.dloliveira@ufpe.br</a><p>Profa. Dra. Maria Danielly Lima de Oliveira, coordenadora</p>
+      <a href="mailto:cesar.sandrade@ufpe.br">cesar.sandrade@ufpe.br</a><p>Prof. Dr. César Augusto Souza de Andrade, vice-coordenador</p>
+    </div>
+  </div>
+  <ul class="redes" aria-label="Redes sociais"></ul>
+  <div class="rodape-fim"><p>© 2026 BioNano, UFPE. Todos os direitos reservados.</p><p>Artigos: Europe PMC. Teses, TCCs, patentes e Lattes: Repositório da UFPE.</p></div>
+</footer>
+<script src="assets/js/dados.js"></script>
+<script src="assets/js/idiomas.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/molecula.js"></script>
+</body>
+</html>
